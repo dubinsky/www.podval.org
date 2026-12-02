@@ -16,12 +16,11 @@
 
 [Объявление](seminar-2014/announcement.md)
 
-Моше Партенский записал, обработал и опубликовал несколько фрагментов на видео:
-[1](https://youtu.be/wtXa-saq6SQ)
-[2](https://youtu.be/_2sUyHnwAI8)
-[3](https://youtu.be/OUJKgPLPs4k)
-[4](https://youtu.be/IMD69QLVCqM)
-[5](https://youtu.be/tk9c87aqkD0).
+Моше Партенский записал, обработал и опубликовал несколько фрагментов на видео: [1](https://youtu.be/wtXa-saq6SQ)
+- [2](https://youtu.be/_2sUyHnwAI8)
+- [3](https://youtu.be/OUJKgPLPs4k)
+- [4](https://youtu.be/IMD69QLVCqM)
+- [5](https://youtu.be/tk9c87aqkD0).
 
 ## Семинар 2015 (ноябрь 7-9) ##
 [Объявление](seminar-2015/announcement.md)
@@ -51,11 +50,13 @@
 Чтобы получать уведомления о встречах семинара (проходящих один-два раза в год),
 [подпишитесь на рассылку](https://groups.google.com/a/podval.org/d/forum/judaism-seminar).
 
-Финансирование семинара осуществляется организацией Mazal Institute,
-возглавляемой Исроэлем Марковым. Если Вы хотите поддержать наши семинары по иудаизму деньгами,
-доброхотные пожертвования (не облагаемые налогами) с пометкой “семинар” направляйте по адресу:
+Финансирование семинара осуществляется организацией Mazal Institute, возглавляемой Исроэлем Марковым.
+Если Вы хотите поддержать наши семинары по иудаизму деньгами, доброхотные пожертвования (не облагаемые налогами) с
+пометкой “семинар” направляйте по адресу:
 ```
 Mazal Institute
 64 Wallingford Road, Brighton, MA 02135
 Paypal: mazalinst@gmail.com
 ```
+
+Leonid Dubinsky, [dub@podval.org](mailto:dub@podval.org)
