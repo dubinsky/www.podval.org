@@ -7,4 +7,5 @@ description = 'www.podval.org'
 
 site {
   treatErrorsAsWarnings = true
+  production = true
 }
