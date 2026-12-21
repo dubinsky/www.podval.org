@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   publish:
-    uses: dubinsky/site-publisher/.github/workflows/publish-pages.yml@7774490b131176d4c06d27c8a41cbec0dc2d2606 # v0.14.0
+    uses: dubinsky/site-publisher/.github/workflows/publish-pages.yml@28624f4c14ce5577d894b23083a7c4757cf6eae8 # v0.14.1
     with:
       gradle-arguments: --no-daemon generateSite
       artifact-path: _site
